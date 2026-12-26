@@ -5,6 +5,8 @@ size: A4-portrait
 lang: ja
 title: 用語集
 paginate: true
+header: Tick Tank
+footer: 用語集
 ---
 
 <!-- markdownlint-disable-file MD025 -->
