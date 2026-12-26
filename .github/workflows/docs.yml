@@ -28,7 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: npx --yes @marp-team/marp-cli@4.5.1 -c marp/marp.config.mjs -I docs/pages -o _site --template bare --no-stdin
-      - run: cp -r docs/pages/images _site/
+      - run: if [ -d docs/pages/images ]; then cp -r docs/pages/images _site/; fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
