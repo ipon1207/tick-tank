@@ -1,0 +1,10 @@
+{
+  "markdown.marp.themes": [
+    "./marp/document.css"
+  ],
+  "markdown.marp.html": "all",
+  // ユーザー設定の "*.css": "tailwindcss" を、このワークスペースでは通常の CSS に戻す
+  "files.associations": {
+    "*.css": "css"
+  },
+}
