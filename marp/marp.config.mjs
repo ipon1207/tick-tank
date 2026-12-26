@@ -19,6 +19,38 @@ svg[data-page='${name}'] > foreignObject > section { transform: none !important;
   )
   .join('\n')
 
+// bare テンプレートの HTML を画面で読むとき、ページを紙のように区切って並べる
+// bare は各ページを画面いっぱいに広げ、背景も白いので、そのままだと境目が見えない
+const SIZES = [
+  { width: 1123, height: 794 },
+  { width: 794, height: 1123 },
+  { width: 1280, height: 720 },
+]
+
+const screenCss = `
+@media screen {
+  html:has(> body > svg[data-marpit-svg]),
+  html > body:has(> svg[data-marpit-svg]) {
+    height: auto;
+    background: #d9dee3;
+    scroll-snap-type: none;
+  }
+  html > body:has(> svg[data-marpit-svg]) {
+    padding: 32px 16px;
+  }
+  html > body > svg[data-marpit-svg] {
+    width: 100%;
+    height: auto;
+    margin: 0 auto 32px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.25);
+  }
+${SIZES.map(
+  ({ width, height }) =>
+    `  html > body > svg[data-marpit-svg][viewBox='0 0 ${width} ${height}'] { max-width: ${width}px; }`,
+).join('\n')}
+}`
+
 const pageOrientation = (md) => {
   const { marpit } = md
 
@@ -57,7 +89,7 @@ const pageOrientation = (md) => {
   const { render } = marpit
   marpit.render = (...args) => {
     const result = render.apply(marpit, args)
-    return { ...result, css: `${result.css}\n${css}` }
+    return { ...result, css: `${result.css}\n${css}\n${screenCss}` }
   }
 }
 
