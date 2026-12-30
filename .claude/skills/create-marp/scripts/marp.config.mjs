@@ -94,7 +94,7 @@ const pageOrientation = (md) => {
 }
 
 export default {
-  themeSet: ['../assets/document.css'],
+  themeSet: ['../assets/business.css', '../assets/developer.css'],
   allowLocalFiles: true, // PDF に手元の図を埋め込むため。信頼できる原稿だけを変換する
   engine: ({ marp }) => marp.use(pageOrientation),
 }
