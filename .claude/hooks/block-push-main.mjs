@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // main ブランチへの git push を止める Claude Code の hook
-// GitHub のルールセットは管理者に迂回を許しているので、AI が迂回しないようにここで止める
+// GitHub のルールセットは管理者を対象外にしていて、利用者の認証で動く AI も対象外になるので、ここで止める
 // 理由は CONTRIBUTING.md の「GitHub の設定」に書いてある
 
 import { execFileSync } from 'node:child_process'

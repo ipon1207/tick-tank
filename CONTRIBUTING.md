@@ -28,7 +28,7 @@ PR はマージコミットで `main` に取り込む。作業中のコミット
 
 ### GitHub の設定
 
-![Claude Code の main への push は hook が止め、作業ブランチへの push だけが GitHub に届く。main はルールセットで守られ、人間だけが緊急時に迂回できる](docs/images/push-guard.drawio.svg)
+![Claude Code の main への push は hook が止め、作業ブランチへの push だけが GitHub に届く。main はルールセットで守られ、緊急時は人間だけがルールに縛られずに push できる](docs/images/push-guard.drawio.svg)
 
 `main` にはルールセットを設定していて、次のことを GitHub が強制する
 
@@ -36,9 +36,9 @@ PR はマージコミットで `main` に取り込む。作業中のコミット
 - force push と削除ができない
 - PR のマージ方法はマージコミットだけ
 
-リポジトリの管理者はこのルールを迂回できる。迂回は緊急時に人間が判断して使うためのもので、AI は使わない
+ただし、リポジトリの管理者だけはこのルールの対象外で、`main` に直接 push できる。これは緊急時に人間が判断して使うための例外で、AI は使わない
 
-Claude Code は利用者の認証で push するので、そのままでは迂回できてしまう。そのため、Claude Code が `main` に push しようとすると hook が止める
+Claude Code は利用者の認証で push するので、そのままでは AI も同じ例外の扱いになる。そのため、Claude Code が `main` に push しようとすると hook が止める
 
 ## 作業の大きさ
 
