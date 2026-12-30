@@ -1,7 +1,7 @@
 ---
 name: 作業タスク
 about: 機能の実装、文書、運用など、やることが決まっている作業
-title: ''
+title: '[task]'
 labels: ''
 assignees: ''
 ---

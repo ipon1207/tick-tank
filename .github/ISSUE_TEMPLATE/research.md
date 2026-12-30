@@ -1,7 +1,7 @@
 ---
 name: 調査タスク
 about: 決めるために、調べたり試したりする
-title: ''
+title: '[research]'
 labels: ''
 assignees: ''
 ---
