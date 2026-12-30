@@ -1,5 +1,5 @@
 ---
-name: 不具合
+name: 不具合報告
 about: 期待した動きと、実際の動きが違う
 title: ''
 labels: bug

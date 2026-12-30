@@ -1,5 +1,5 @@
 ---
-name: 調査
+name: 調査タスク
 about: 決めるために、調べたり試したりする
 title: ''
 labels: ''
