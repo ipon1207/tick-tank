@@ -9,7 +9,8 @@ docs
 ├─ adr            # ADR
 ├─ images
 ├─ index.html     # トップページ（Marp を使わない）
-└─ glossary.md    # 用語集
+├─ glossary.md    # 用語集
+└─ prd.md         # PRD
 ```
 
 `docs/` 下のドキュメントはワークフローにより、GitHub Pages で HTML として配信される。Markdown は Marp で変換し、HTML はそのまま配信する
