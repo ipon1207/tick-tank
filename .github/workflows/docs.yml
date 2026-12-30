@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
-      - 'marp/**'
+      - '.claude/skills/create-marp/**'
       - '.github/workflows/docs.yml'
   workflow_dispatch:
 
@@ -27,7 +27,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-      - run: npx --yes @marp-team/marp-cli@4.5.1 -c marp/marp.config.mjs -I docs -o _site --template bare --no-stdin
+      - run: npx --yes @marp-team/marp-cli@4.5.1 -c .claude/skills/create-marp/scripts/marp.config.mjs -I docs -o _site --template bare --no-stdin
       - run: if [ -d docs/images ]; then cp -r docs/images _site/; fi
       # Marp を使わず HTML で書いたページは、そのまま配信する
       - run: cd docs && find . -name '*.html' -exec cp --parents {} ../_site/ \;
