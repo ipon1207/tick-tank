@@ -1,7 +1,7 @@
 ---
 type: explanation
 marp: true
-theme: document
+theme: business
 size: A4-portrait
 lang: ja
 paginate: true

@@ -1,6 +1,7 @@
 {
   "markdown.marp.themes": [
-    "./.claude/skills/create-marp/assets/document.css"
+    "./.claude/skills/create-marp/assets/business.css",
+    "./.claude/skills/create-marp/assets/developer.css"
   ],
   "markdown.marp.html": "all",
   // ユーザー設定の "*.css": "tailwindcss" を、このワークスペースでは通常の CSS に戻す

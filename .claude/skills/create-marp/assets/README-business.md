@@ -1,6 +1,6 @@
 ---
 marp: true
-theme: document
+theme: business
 size: A4-portrait
 lang: ja
 title: Marp 文書テーマ 説明マニュアル
@@ -26,7 +26,7 @@ Marp 文書テーマ
 ## このマニュアルについて
 
 Markdown から、読むための A4 文書を PDF で作るテーマの使い方をまとめる。
-原稿は `README.md` である。書き方に迷ったら、人も AI も原稿を見て真似る。
+原稿は `README-business.md` である。書き方に迷ったら、人も AI も原稿を見て真似る。
 
 ## 目次
 
@@ -89,11 +89,13 @@ Markdown から、読むための A4 文書を PDF で作るテーマの使い�
 
 | ファイル | 役割 |
 | --- | --- |
-| `document.css` | テーマ本体 |
+| `business.css` | テーマ本体 |
+| `developer.css` | 開発者向けのテーマ（`business.css` を引き継ぐ） |
 | `marp.config.mjs` | ページごとに用紙の向きを変える設定 |
 | `check-overflow.mjs` | はみ出しとセルの行数を検査するスクリプト |
 | `images/` | 図の置き場所 |
-| `README.md` | このマニュアルの原稿 |
+| `README-business.md` | このマニュアルの原稿 |
+| `README-developer.md` | 開発者向け資料の書き方の原稿 |
 
 Node.js と、Chrome か Edge が必要である。上のファイルは同じフォルダに置く。
 
@@ -104,7 +106,7 @@ Node.js と、Chrome か Edge が必要である。上のファイルは同じ�
 ## 文書ができるまで
 
 1. **原稿を書く**
-   `README.md` の先頭を写し、ページごとにクラスを選んで書く
+   `README-business.md` の先頭を写し、ページごとにクラスを選んで書く
 2. **検査する**
    はみ出し、2 行以上のセル、読み込めない画像を見つける
 3. **直す**
@@ -146,7 +148,7 @@ npx @marp-team/marp-cli 原稿.md --pdf --no-stdin
 ```yaml
 ---
 marp: true
-theme: document
+theme: business
 size: A4-portrait
 lang: ja
 title: 経費精算システム 操作手順書
@@ -485,7 +487,7 @@ pdftoppm -r 80 -png 原稿.pdf page
 
 ## テーマを変更する
 
-色、フォント、文字の大きさは、`document.css` の先頭にある変数で変える。
+色、フォント、文字の大きさは、`business.css` の先頭にある変数で変える。
 
 | 変数 | 使われる場所 |
 | --- | --- |
@@ -501,6 +503,6 @@ pdftoppm -r 80 -png 原稿.pdf page
 変更したら、このマニュアルを変換して、すべてのページの種類を確かめる。
 
 ```bash
-node check-overflow.mjs README.md
-npx @marp-team/marp-cli README.md --pdf --no-stdin
+node check-overflow.mjs README-business.md
+npx @marp-team/marp-cli README-business.md --pdf --no-stdin
 ```

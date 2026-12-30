@@ -22,7 +22,7 @@
 <g text-anchor="middle">
 <text x="110" y="244" font-weight="700">原稿.md</text><text x="110" y="270">images/ の図</text>
 <text x="400" y="100" font-weight="700">check-overflow.mjs</text><text x="400" y="126">はみ出しを検査する</text>
-<text x="400" y="244" font-weight="700">document.css</text><text x="400" y="270" font-weight="700">marp.config.mjs</text>
+<text x="400" y="244" font-weight="700">business.css</text><text x="400" y="270" font-weight="700">marp.config.mjs</text>
 <text x="400" y="390" font-weight="700">marp-cli</text><text x="400" y="416">PDF に変換する</text>
 <text x="690" y="100" font-weight="700">検査の結果</text><text x="690" y="126">問題のあるページ</text>
 <text x="690" y="390" font-weight="700">原稿.pdf</text><text x="690" y="416">提出するもの</text>
